@@ -1,0 +1,50 @@
+site_name: dev-aliases
+site_description: One-click installer for Terraform and Git aliases on Windows — CMD and PowerShell
+site_author: VishalSyntax
+site_url: https://VishalSyntax.github.io/install-dev-aliases
+
+repo_name: VishalSyntax/install-dev-aliases
+repo_url: https://github.com/VishalSyntax/install-dev-aliases
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Alias Reference: aliases-reference.md
+  - Extras:
+    - Terraform Shared Cache: terraform-cache.md
+  - Contributing: contributing.md
+
+extra_javascript:
+  - javascripts/download.js
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - tables
+  - attr_list
